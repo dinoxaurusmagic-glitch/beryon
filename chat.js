@@ -27,11 +27,11 @@
     var cont = document.createElement("div");
     cont.innerHTML =
       '<button id="bb-open" type="button" aria-label="Abrir chat" aria-expanded="false" aria-controls="bb-chat">' +
-        '<img src="chat-logo.webp" width="192" height="192" alt="" aria-hidden="true">' +
+        '<img src="beryon-chat.webp" width="192" height="192" alt="" aria-hidden="true">' +
         '<span class="bb-x" aria-hidden="true">×</span>' +
       '</button>' +
       '<div id="bb-chat" role="dialog" aria-label="Asistente BERYON" hidden>' +
-        '<div id="bb-head"><span id="bb-head-title"><img src="chat-logo.webp" width="192" height="192" alt=""><span>Asistente BERYON<small>Información educativa</small></span></span>' +
+        '<div id="bb-head"><span id="bb-head-title"><img src="beryon-chat.webp" width="192" height="192" alt=""><span>Asistente BERYON<small>Información educativa</small></span></span>' +
         '<button id="bb-close" type="button" aria-label="Cerrar chat">×</button></div>' +
         '<div id="bb-log" aria-live="polite"></div>' +
         '<div id="bb-note">Información educativa. No sustituye la valoración médica.</div>' +

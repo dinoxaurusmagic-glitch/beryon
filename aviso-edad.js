@@ -27,8 +27,8 @@
     "#ae-caja p.ae-intro{font-size:14px;line-height:1.5;margin:0 0 16px;color:#3a5470}" +
     "#ae-caja ul{list-style:none;padding:0;margin:0 0 18px;text-align:left}" +
     "#ae-caja li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;padding:9px 12px;background:#eef5f9;border-radius:10px;margin-bottom:8px}" +
-    "#ae-caja li span.ae-ok{flex:0 0 20px;height:20px;border-radius:50%;background:#0789c5;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}" +
-    "#ae-si{display:block;width:100%;border:0;border-radius:12px;background:#0789c5;color:#fff;font:700 15px Montserrat,Inter,Arial,sans-serif;padding:14px;cursor:pointer;transition:background .2s}" +
+    "#ae-caja li span.ae-ok{flex:0 0 20px;height:20px;border-radius:50%;background:#c5080a;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}" +
+    "#ae-si{display:block;width:100%;border:0;border-radius:12px;background:#c5080a;color:#fff;font:700 15px Montserrat,Inter,Arial,sans-serif;padding:14px;cursor:pointer;transition:background .2s}" +
     "#ae-si:hover,#ae-si:focus-visible{background:#056a99}" +
     "#ae-no{display:block;width:100%;border:0;background:transparent;color:#5b7189;font:600 14px Inter,Arial,sans-serif;padding:12px 8px 2px;cursor:pointer;text-decoration:underline}" +
     "#ae-caja p.ae-legal{font-size:11.5px;color:#6b8096;margin:12px 0 0;line-height:1.4}" +
@@ -46,7 +46,7 @@
     fondo.setAttribute("aria-labelledby", "ae-titulo");
     fondo.innerHTML =
       '<div id="ae-caja">' +
-        '<div class="ae-top"><img src="logo-beryon.webp" alt="BERYON" width="150"></div>' +
+        '<div class="ae-top"><img src="beryon-logo.svg" alt="BERYON" width="170" height="64"></div>' +
         '<h2 id="ae-titulo">Antes de continuar</h2>' +
         '<p class="ae-intro">Este sitio ofrece péptidos de grado investigación. Para entrar, confirma que:</p>' +
         '<ul>' +

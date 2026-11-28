@@ -38,7 +38,7 @@ h1{font-weight:800}
 
 .footer-bottom div:nth-child(2),
 .footer-bottom .script{
-  color:#7fdcff;
+  color:#f2b544;
 }
 
 .footer-social a{
@@ -47,6 +47,30 @@ h1{font-weight:800}
 }
 
 .footer-social a:hover{
-  background:rgba(98,220,255,.12);
-  border-color:rgba(98,220,255,.55);
+  background:rgba(242,181,68,.12);
+  border-color:rgba(242,181,68,.55);
 }
+
+
+/* =====================================================
+   MARCA NUEVA: logo B roja + azul marino, rojo y dorado
+===================================================== */
+:root{--beryon-navy:#011a3f;--beryon-red:#e30403;--beryon-gold:#f2b544}
+
+/* Logo de la barra superior (versión horizontal) */
+.brand img{
+  width:auto!important;height:44px!important;max-height:none!important;max-width:none!important;
+  object-fit:contain!important;background:transparent!important;
+  padding:0!important;border-radius:0!important;transform:none!important;
+}
+@media(max-width:900px){.brand img{height:38px!important}}
+@media(max-width:420px){.brand img{height:32px!important}}
+
+/* Logo del pie de página (versión apilada) */
+.footer-logo img{width:210px!important;max-width:100%!important;height:auto!important}
+
+/* Línea roja fina bajo la barra superior, como en las etiquetas */
+header{border-bottom:3px solid var(--beryon-red)}
+
+/* Selección de texto con los colores de marca */
+::selection{background:var(--beryon-red);color:#fff}
