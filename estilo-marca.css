@@ -74,3 +74,18 @@ header{border-bottom:3px solid var(--beryon-red)}
 
 /* Selección de texto con los colores de marca */
 ::selection{background:var(--beryon-red);color:#fff}
+
+/* Botones rojos: rojo más profundo, borde oscuro y contorno suave en las letras
+   para que el texto blanco se lea bien y se vea dónde termina el botón */
+.cart-link,.hero-btn,.btn-primary,a.main,.calculate,.action.primary,
+.filter-btn.active,.rv-btn.rv-primary,.card-btn.primary,#ae-si{
+  background:linear-gradient(135deg,#d0161a,#9a0507)!important;
+  color:#fff!important;
+  border:1px solid #5e0204!important;
+  text-shadow:0 1px 1px rgba(0,0,0,.55),0 0 1px rgba(0,0,0,.7);
+  font-weight:700;
+}
+.cart-link:hover,.hero-btn:hover,.btn-primary:hover,a.main:hover,.calculate:hover,
+.action.primary:hover,.filter-btn.active:hover,.rv-btn.rv-primary:hover,.card-btn.primary:hover,#ae-si:hover{
+  background:linear-gradient(135deg,#b31114,#7a0405)!important;
+}
