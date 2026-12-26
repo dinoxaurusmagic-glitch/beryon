@@ -7,12 +7,12 @@
 #bb-open[aria-expanded="true"] .bb-x{display:block}
 #bb-head-title{display:flex;align-items:center;gap:10px}
 #bb-head-title img{width:30px;height:30px;border-radius:50%;background:#fff;padding:2px}
-#bb-head-title small{display:block;font-weight:400;font-size:11px;color:#f2d39a}
+#bb-head-title small{display:block;font-weight:400;font-size:11px;color:#1f4867}
 @media(prefers-reduced-motion:reduce){#bb-open{transition:none}#bb-open:hover{transform:none}}
 #bb-chat{position:fixed;right:18px;bottom:92px;width:min(360px,calc(100vw - 36px));height:min(460px,calc(100vh - 120px));background:#fff;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;z-index:3000;font-family:Arial,sans-serif}
 #bb-chat[hidden],#bb-open[hidden]{display:none}
-#bb-head{background:#062543;color:#fff;padding:12px 14px;font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center}
-#bb-close{border:0;background:transparent;color:#fff;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+#bb-head{background:#8ed4f4;color:#04294a;padding:12px 14px;font-weight:700;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+#bb-close{border:0;background:transparent;color:#04294a;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
 #bb-log{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:14px}
 .bb-m{max-width:85%;padding:9px 12px;border-radius:12px;line-height:1.4;white-space:pre-wrap}
 .bb-u{align-self:flex-end;background:#c5080a;color:#fff}
@@ -22,7 +22,7 @@
 #bb-note{font-size:11px;color:#617991;padding:0 12px 6px}
 #bb-form{display:flex;border-top:1px solid #dce8ef}
 #bb-in{flex:1;border:0;padding:12px;font-size:16px;outline:none;min-width:0}
-#bb-send{border:0;background:#062543;color:#fff;padding:0 16px;cursor:pointer;font-weight:700}
+#bb-send{border:0;background:#c5080a;color:#fff;padding:0 16px;cursor:pointer;font-weight:700}
 #bb-send:disabled{opacity:.6;cursor:default}
 @media(max-width:650px){
 #bb-open{width:54px;height:54px;right:14px;bottom:14px}

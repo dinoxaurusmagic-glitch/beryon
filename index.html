@@ -6,19 +6,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>BERYON Ecuador | Advanced Peptide Research</title>
+<title>BERYON | Advanced Peptide Research</title>
 
-<meta name="description" content="BERYON Ecuador: información científica sobre péptidos, metabolismo, rendimiento, recuperación, neurociencia, piel y longevidad. Ciencia e investigación desde Ecuador.">
+<meta name="description" content="BERYON: información científica sobre péptidos, metabolismo, rendimiento, recuperación, neurociencia, piel y longevidad.">
 
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 
 <meta name="author" content="BERYON">
-<meta name="theme-color" content="#032442">
+<meta name="theme-color" content="#8ed4f4">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://beryon.net/">
 
-<!-- Imagen principal: se pide primero para que la portada aparezca rápido -->
-<link rel="preload" as="image" href="beryon-ecuador-hero.webp" type="image/webp" fetchpriority="high">
+
+
 
 <!-- Fuente caligráfica (antes "Brush Script MT", que no existe en Android ni iPhone) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,19 +28,19 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_EC">
 <meta property="og:site_name" content="BERYON">
-<meta property="og:title" content="BERYON Ecuador | Advanced Peptide Research">
-<meta property="og:description" content="Ciencia avanzada para un futuro más saludable. Péptidos, investigación e información científica desde Ecuador.">
+<meta property="og:title" content="BERYON | Advanced Peptide Research">
+<meta property="og:description" content="Ciencia avanzada para un futuro más saludable. Péptidos, investigación e información científica.">
 <meta property="og:url" content="https://beryon.net/">
-<meta property="og:image" content="https://beryon.net/beryon-og.jpg">
+<meta property="og:image" content="https://beryon.net/beryon-compartir.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="BERYON Advanced Peptide Research">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BERYON Ecuador | Advanced Peptide Research">
-<meta name="twitter:description" content="Péptidos, ciencia e investigación desde Ecuador.">
-<meta name="twitter:image" content="https://beryon.net/beryon-og.jpg">
+<meta name="twitter:title" content="BERYON | Advanced Peptide Research">
+<meta name="twitter:description" content="Péptidos, ciencia e investigación.">
+<meta name="twitter:image" content="https://beryon.net/beryon-compartir.jpg">
 <meta name="twitter:image:alt" content="BERYON Advanced Peptide Research">
 
 
@@ -55,10 +55,6 @@
       "alternateName":"BERYON Advanced Peptide Research",
       "url":"https://beryon.net/",
       "logo":"https://beryon.net/beryon-logo.png",
-      "areaServed":{
-        "@type":"Country",
-        "name":"Ecuador"
-      },
       "sameAs":[
         "https://www.facebook.com/profile.php?id=61592075751226",
         "https://www.instagram.com/beryon.ec/",
@@ -80,1054 +76,11 @@
 </script>
 
 
-<style>
 
-/* =========================
-   VARIABLES
-========================= */
 
-:root{
---navy:#062543;
---navy-dark:#032442;
---ink:#09234a;
---title:#082a5d;
---text:#385c79;
---muted:#617991;
---cyan:#f2b544;
---accent:#c5080a;
---line:#dce8f0;
---script:"Great Vibes","Brush Script MT",cursive;
-}
-
-
-/* =========================
-   BASE
-========================= */
-
-*{box-sizing:border-box;margin:0;padding:0}
-
-html{scroll-behavior:smooth}
-
-body{
-font-family:Arial,Helvetica,sans-serif;
-background:#fff;
-color:var(--ink);
-overflow-x:hidden;
-}
-
-img{display:block;max-width:100%}
-
-a{text-decoration:none;color:inherit}
-
-button{font-family:inherit}
-
-:focus-visible{
-outline:3px solid var(--cyan);
-outline-offset:3px;
-}
-
-.skip-link{
-position:absolute;
-left:-9999px;
-top:0;
-z-index:4000;
-background:#fff;
-color:var(--navy);
-padding:12px 18px;
-font-weight:700;
-border-radius:0 0 8px 0;
-}
-
-.skip-link:focus{left:0}
-
-.icon{
-width:1em;
-height:1em;
-display:inline-block;
-fill:none;
-stroke:currentColor;
-stroke-width:1.6;
-stroke-linecap:round;
-stroke-linejoin:round;
-}
-
-.section-label{
-font-size:12px;
-font-weight:900;
-letter-spacing:4px;
-color:#c5080a;
-text-transform:uppercase;
-margin-bottom:11px;
-}
-
-.outline-btn{
-display:inline-flex;
-width:max-content;
-min-height:47px;
-align-items:center;
-justify-content:center;
-padding:0 20px;
-border-radius:7px;
-border:1.5px solid #c5080a;
-color:#07366b;
-font-size:12px;
-font-weight:900;
-transition:background .2s;
-}
-
-.outline-btn:hover{background:#edf9fe}
-
-
-/* =========================
-   HEADER
-========================= */
-
-header{
-position:sticky;
-top:0;
-z-index:1000;
-background:var(--navy);
-border-bottom:1px solid rgba(255,255,255,.08);
-box-shadow:0 4px 18px rgba(0,0,0,.14);
-}
-
-.nav{
-width:100%;
-max-width:1540px;
-min-height:82px;
-margin:auto;
-padding:7px 26px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:18px;
-}
-
-.brand{
-display:flex;
-align-items:center;
-flex-shrink:0;
-}
-
-.brand img{
-width:210px;
-height:auto;
-}
-
-.menu{
-margin-left:auto;
-display:flex;
-align-items:center;
-gap:18px;
-font-size:12.5px;
-font-weight:700;
-color:#fff;
-}
-
-.menu a{
-position:relative;
-white-space:nowrap;
-opacity:.96;
-transition:color .2s;
-}
-
-.menu a:hover,
-.menu a.active{color:#f2b544}
-
-.menu a.active::after{
-content:"";
-position:absolute;
-left:0;
-right:0;
-bottom:-12px;
-height:2px;
-background:#f2b544;
-border-radius:8px;
-}
-
-.cart-link{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:7px;
-min-height:44px;
-padding:0 15px;
-border-radius:12px;
-background:linear-gradient(135deg,#f0282b,#c5080a);
-color:#fff;
-box-shadow:0 8px 22px rgba(227,4,3,.30);
-font-weight:900;
-transition:transform .2s,background .2s;
-}
-
-.menu a.cart-link:hover{
-transform:translateY(-2px);
-background:linear-gradient(135deg,#f0282b,#b5070a);
-color:#fff;
-}
-
-.cart-link::after{display:none}
-
-.cart-link .icon{font-size:18px}
-
-.mobile-btn{
-display:none;
-width:46px;
-height:46px;
-align-items:center;
-justify-content:center;
-border-radius:12px;
-border:1px solid rgba(255,255,255,.18);
-background:transparent;
-color:#fff;
-font-size:22px;
-cursor:pointer;
-}
-
-
-/* =========================
-   HERO
-========================= */
-
-.hero{
-position:relative;
-min-height:470px;
-display:flex;
-align-items:center;
-overflow:hidden;
-background:
-linear-gradient(90deg,rgba(3,29,56,.92) 0%,rgba(3,34,65,.74) 31%,rgba(3,34,65,.18) 57%,rgba(3,34,65,.02) 100%),
-url("beryon-ecuador-hero.webp") center 48% / cover no-repeat #0a3159;
-}
-
-.hero-panel{
-position:absolute;
-top:0;
-right:0;
-bottom:0;
-width:43%;
-z-index:1;
-background:url("beryon-hero-panel.webp") right center / auto 100% no-repeat;
-clip-path:polygon(23% 0,100% 0,100% 100%,0 100%);
-pointer-events:none;
-}
-
-.hero-inner{
-position:relative;
-z-index:3;
-width:100%;
-max-width:1540px;
-margin:auto;
-padding:40px 48px;
-}
-
-.hero-copy{max-width:580px}
-
-.hero-kicker{
-font-size:13px;
-font-weight:600;
-letter-spacing:7px;
-color:#fff;
-margin-bottom:13px;
-}
-
-.hero h1{
-font-size:clamp(46px,4.6vw,64px);
-line-height:1;
-letter-spacing:-1.6px;
-font-weight:900;
-color:#fff;
-margin-bottom:17px;
-}
-
-.hero h1 span{
-display:block;
-color:#f2b544;
-}
-
-.hero-description{
-font-size:17px;
-line-height:1.5;
-color:#fff;
-max-width:530px;
-margin-bottom:22px;
-text-shadow:0 2px 9px rgba(0,0,0,.25);
-}
-
-.hero-btn{
-display:inline-flex;
-min-height:50px;
-align-items:center;
-justify-content:center;
-padding:0 23px;
-border-radius:6px;
-background:linear-gradient(135deg,#f0282b,#c5080a);
-color:#fff;
-font-size:13px;
-font-weight:900;
-box-shadow:0 10px 25px rgba(197,8,10,.28);
-transition:transform .2s;
-}
-
-.hero-btn:hover{transform:translateY(-2px)}
-
-
-/* =========================
-   PILARES
-========================= */
-
-.pillars{
-position:relative;
-z-index:5;
-background:#fff;
-border-top:1px solid #e6eef4;
-border-bottom:1px solid #e0eaf1;
-}
-
-.pillars-grid{
-max-width:1540px;
-margin:auto;
-display:grid;
-grid-template-columns:repeat(4,1fr);
-list-style:none;
-}
-
-.pillar{
-min-height:132px;
-display:flex;
-flex-direction:column;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:18px 20px;
-position:relative;
-}
-
-.pillar:not(:last-child)::after{
-content:"";
-position:absolute;
-right:0;
-top:22px;
-bottom:22px;
-width:1px;
-background:#d9e4eb;
-}
-
-.pillar .icon{
-font-size:32px;
-color:#c5080a;
-margin-bottom:10px;
-}
-
-.pillar strong{
-font-size:13px;
-letter-spacing:1.3px;
-line-height:1.45;
-color:#163c70;
-}
-
-
-/* =========================
-   ESENCIA
-========================= */
-
-.essence{
-display:grid;
-grid-template-columns:38% 62%;
-min-height:405px;
-background:#fff;
-}
-
-.essence-copy{
-padding:44px 45px;
-display:flex;
-justify-content:center;
-flex-direction:column;
-background:linear-gradient(140deg,#fff,#f2f8fc);
-}
-
-.essence-copy h2{
-font-size:clamp(37px,4vw,51px);
-line-height:1.04;
-letter-spacing:-1.2px;
-color:#07285c;
-margin-bottom:18px;
-}
-
-.essence-copy p{
-max-width:500px;
-font-size:14px;
-line-height:1.65;
-color:var(--text);
-margin-bottom:20px;
-}
-
-.essence-visual{
-position:relative;
-min-height:405px;
-background:url("beryon-vials.webp") center / cover no-repeat #0a3159;
-overflow:hidden;
-}
-
-.essence-overlay{
-position:absolute;
-right:0;
-top:0;
-bottom:0;
-width:43%;
-display:flex;
-align-items:center;
-padding:32px 38px;
-background:linear-gradient(90deg,rgba(2,34,64,.56),rgba(3,31,59,.95));
-color:#fff;
-}
-
-.essence-overlay > div{
-width:100%;
-max-width:390px;
-}
-
-.essence-overlay h3{
-font-size:clamp(24px,2.45vw,34px);
-line-height:1.14;
-margin-bottom:17px;
-}
-
-.essence-overlay .line{
-width:48px;
-height:2px;
-background:#fff;
-margin-bottom:19px;
-}
-
-.essence-overlay p{
-font-size:17px;
-line-height:1.48;
-letter-spacing:2.2px;
-}
-
-
-/* =========================
-   ÁREAS
-========================= */
-
-.areas{
-padding:34px 22px 44px;
-background:#fff;
-}
-
-.areas-head{
-text-align:center;
-margin-bottom:25px;
-}
-
-.areas-head h2{
-font-size:clamp(31px,3.5vw,43px);
-line-height:1.06;
-color:var(--title);
-margin-bottom:7px;
-}
-
-.areas-head p{
-color:var(--muted);
-font-size:14px;
-}
-
-.area-grid{
-max-width:1450px;
-margin:auto;
-display:grid;
-grid-template-columns:repeat(6,1fr);
-gap:14px;
-}
-
-.area-card{
-display:flex;
-flex-direction:column;
-overflow:hidden;
-border-radius:10px;
-background:#fff;
-border:1px solid var(--line);
-box-shadow:0 8px 23px rgba(18,57,91,.08);
-transition:transform .2s,box-shadow .2s;
-}
-
-.area-card:hover{
-transform:translateY(-4px);
-box-shadow:0 15px 32px rgba(18,57,91,.14);
-}
-
-.area-card img{
-width:100%;
-height:135px;
-object-fit:cover;
-background:#e8f1f6;
-}
-
-.area-body{padding:13px 14px 15px}
-
-.area-body h3{
-font-size:15px;
-color:#092b5e;
-margin-bottom:7px;
-}
-
-.area-body p{
-min-height:48px;
-font-size:12px;
-line-height:1.47;
-color:#58738d;
-margin-bottom:10px;
-}
-
-.area-link{
-font-size:12px;
-font-weight:900;
-color:var(--accent);
-}
-
-
-/* =========================
-   ECUADOR / VISIÓN
-========================= */
-
-.vision{
-display:grid;
-grid-template-columns:36% 64%;
-min-height:335px;
-background:linear-gradient(120deg,#f9fcfe,#edf6fa);
-}
-
-.vision-image{
-min-height:335px;
-background:url("beryon-ecuador-leaf.webp") center / cover no-repeat #dfeef5;
-}
-
-.vision-content{
-display:grid;
-grid-template-columns:1fr .55fr;
-align-items:center;
-gap:35px;
-padding:37px 45px;
-}
-
-.vision-copy h2{
-font-size:clamp(31px,3.5vw,43px);
-line-height:1.07;
-color:#092b5e;
-margin-bottom:13px;
-}
-
-.vision-copy p{
-max-width:650px;
-font-size:17px;
-line-height:1.55;
-color:#345b7d;
-margin-bottom:19px;
-}
-
-.values{
-padding-left:35px;
-border-left:1px solid #cadde9;
-display:grid;
-gap:19px;
-list-style:none;
-}
-
-.value{
-display:grid;
-grid-template-columns:44px 1fr;
-gap:12px;
-align-items:center;
-}
-
-.value .icon{
-font-size:28px;
-color:#c5080a;
-}
-
-.value strong{
-display:block;
-font-size:13px;
-letter-spacing:1.1px;
-color:#204c7a;
-}
-
-.value span{
-font-size:12px;
-color:#58728a;
-}
-
-
-/* =========================
-   PÉPTIDOS DESTACADOS
-========================= */
-
-.featured-peptides{
-padding:44px 22px;
-text-align:center;
-background:#fff;
-border-top:1px solid #e4edf3;
-}
-
-.featured-peptides h2{
-font-size:clamp(28px,3.2vw,40px);
-color:var(--title);
-margin-bottom:8px;
-}
-
-.featured-peptides p{
-color:var(--muted);
-font-size:14px;
-line-height:1.5;
-}
-
-.featured-peptides-links{
-max-width:900px;
-margin:22px auto;
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
-gap:12px;
-}
-
-.featured-peptides-links a{
-padding:11px 20px;
-border:1.5px solid #c5080a;
-border-radius:7px;
-color:#07366b;
-font-size:13px;
-font-weight:900;
-transition:background .2s;
-}
-
-.featured-peptides-links a:hover{background:#edf9fe}
-
-.see-all{
-color:var(--accent);
-font-weight:900;
-}
-
-
-/* =========================
-   AVISO
-========================= */
-
-.notice{
-background:#f3f8fb;
-border-top:1px solid #e1ebf2;
-padding:26px 22px;
-}
-
-.notice-inner{
-max-width:980px;
-margin:auto;
-display:flex;
-gap:16px;
-align-items:flex-start;
-}
-
-.notice .icon{
-flex-shrink:0;
-font-size:26px;
-color:#c5080a;
-margin-top:2px;
-}
-
-.notice strong{
-display:block;
-font-size:12px;
-letter-spacing:2px;
-color:#163c70;
-margin-bottom:6px;
-}
-
-.notice p{
-font-size:13px;
-line-height:1.6;
-color:#4b6680;
-}
-
-
-/* =========================
-   FOOTER
-========================= */
-
-footer{
-background:var(--navy-dark);
-color:#fff;
-}
-
-.footer-main{
-max-width:1450px;
-margin:auto;
-min-height:100px;
-padding:18px 28px;
-display:grid;
-grid-template-columns:260px 1fr auto;
-align-items:center;
-gap:30px;
-}
-
-.footer-logo img{
-width:220px;
-height:auto;
-}
-
-.footer-nav{
-display:flex;
-justify-content:center;
-gap:20px;
-flex-wrap:wrap;
-font-size:12px;
-font-weight:700;
-}
-
-.footer-nav a:hover{color:#f2b544}
-
-.footer-social{
-display:flex;
-align-items:center;
-justify-content:flex-end;
-gap:9px;
-}
-
-.footer-social a{
-width:38px;
-height:38px;
-display:flex;
-align-items:center;
-justify-content:center;
-border-radius:50%;
-border:1px solid rgba(255,255,255,.25);
-transition:background .2s;
-}
-
-.footer-social a:hover{background:rgba(255,255,255,.1)}
-
-.footer-social svg{
-width:19px;
-height:19px;
-display:block;
-}
-
-.footer-bottom{
-background:#fff;
-color:#244d77;
-min-height:70px;
-padding:17px 96px 17px 28px;
-display:grid;
-grid-template-columns:1fr auto 1fr;
-align-items:center;
-gap:15px;
-font-size:11px;
-letter-spacing:1.25px;
-}
-
-.footer-bottom .script{
-text-align:center;
-font-family:var(--script);
-font-size:28px;
-white-space:nowrap;
-letter-spacing:.5px;
-color:#0b3d76;
-}
-
-.footer-bottom div:last-child{text-align:right}
-
-
-/* =========================
-   ESCRITORIO PEQUEÑO
-========================= */
-
-@media(max-width:1250px) and (min-width:921px){
-
-.nav{padding:7px 14px;gap:10px}
-
-.brand img{width:172px}
-
-.menu{gap:11px;font-size:11px}
-
-.cart-link{min-height:40px;padding:0 11px;gap:5px}
-
-.cart-link .icon{font-size:16px}
-
-}
-
-@media(max-width:1180px){
-
-.hero-panel{width:41%}
-
-.essence-overlay{width:45%}
-
-.area-grid{grid-template-columns:repeat(3,1fr)}
-
-}
-
-
-/* =========================
-   TABLET Y MENÚ MÓVIL
-========================= */
-
-@media(max-width:920px){
-
-.nav{min-height:68px;padding:6px 12px}
-
-.brand img{width:170px}
-
-.mobile-btn{display:flex}
-
-.menu{display:none}
-
-.menu.open{
-display:flex;
-position:fixed;
-top:68px;
-left:12px;
-right:12px;
-max-height:calc(100vh - 84px);
-overflow:auto;
-flex-direction:column;
-align-items:stretch;
-gap:0;
-padding:14px;
-border-radius:15px;
-background:var(--navy-dark);
-box-shadow:0 25px 70px rgba(0,0,0,.45);
-}
-
-.menu.open a{
-padding:14px 12px;
-border-bottom:1px solid rgba(255,255,255,.08);
-}
-
-.menu.open .cart-link{
-margin-top:8px;
-min-height:48px;
-border-bottom:0;
-}
-
-.menu a.active::after{display:none}
-
-.hero-panel{display:none}
-
-.hero{
-min-height:500px;
-background:
-linear-gradient(90deg,rgba(3,30,57,.91),rgba(3,35,67,.48)),
-url("beryon-ecuador-hero.webp") center / cover no-repeat #0a3159;
-}
-
-.hero-copy{max-width:650px}
-
-.pillars-grid{grid-template-columns:repeat(2,1fr)}
-
-.pillar:nth-child(2)::after{display:none}
-
-.essence{grid-template-columns:1fr}
-
-.essence-visual{min-height:430px}
-
-.essence-overlay{width:44%}
-
-.vision{grid-template-columns:1fr}
-
-.vision-image{min-height:320px}
-
-.footer-main{
-grid-template-columns:1fr;
-text-align:center;
-}
-
-.footer-logo img{margin:auto}
-
-.footer-social{justify-content:center}
-
-.footer-bottom{
-grid-template-columns:1fr;
-text-align:center;
-padding:17px 28px 80px;
-}
-
-.footer-bottom .script{white-space:normal}
-
-.footer-bottom div:last-child{text-align:center}
-
-}
-
-
-/* =========================
-   CELULAR
-========================= */
-
-@media(max-width:650px){
-
-.mobile-btn{width:43px;height:43px;font-size:21px;border-radius:11px}
-
-/* Hero */
-.hero{
-min-height:455px;
-background:
-linear-gradient(90deg,rgba(3,30,57,.88),rgba(3,35,67,.46)),
-url("beryon-ecuador-hero.webp") center / cover no-repeat #0a3159;
-}
-
-.hero-inner{padding:38px 20px 36px}
-
-.hero-copy{max-width:100%}
-
-.hero-kicker{font-size:10px;letter-spacing:4px;margin-bottom:10px}
-
-.hero h1{
-font-size:clamp(36px,10.7vw,49px);
-line-height:1.02;
-letter-spacing:-1px;
-margin-bottom:16px;
-}
-
-.hero-description{font-size:15px;line-height:1.45;margin-bottom:19px}
-
-.hero-btn{min-height:47px;padding:0 18px;font-size:12px}
-
-/* Pilares en cuadrícula 2x2 */
-.pillar{
-min-height:140px;
-padding:18px 12px;
-border-bottom:1px solid #e1ebf2;
-}
-
-.pillar:nth-child(odd){border-right:1px solid #e1ebf2}
-
-.pillar:nth-last-child(-n+2){border-bottom:none}
-
-.pillar::after{display:none}
-
-.pillar:not(:last-child)::after{display:none}
-
-.pillar .icon{font-size:28px;margin-bottom:8px}
-
-.pillar strong{font-size:11.5px;line-height:1.4;letter-spacing:1px}
-
-/* Esencia */
-.essence-copy{padding:34px 22px 28px}
-
-.section-label{font-size:10px;letter-spacing:3px;margin-bottom:9px}
-
-.essence-copy h2{
-font-size:32px;
-line-height:1.04;
-letter-spacing:-.5px;
-margin-bottom:16px;
-}
-
-.essence-copy p{line-height:1.55;margin-bottom:18px}
-
-.outline-btn{min-height:44px;padding:0 16px;font-size:11.5px}
-
-.essence-visual{min-height:390px}
-
-.essence-overlay{
-left:0;
-right:0;
-top:auto;
-bottom:0;
-width:100%;
-min-height:150px;
-padding:18px 22px;
-background:linear-gradient(180deg,rgba(3,31,59,.32),rgba(3,31,59,.94));
-}
-
-.essence-overlay h3{
-font-size:21px;
-line-height:1.08;
-margin-bottom:10px;
-max-width:280px;
-}
-
-.essence-overlay .line{width:40px;margin-bottom:10px}
-
-.essence-overlay p{font-size:12.5px;line-height:1.38;letter-spacing:1.8px}
-
-/* Áreas */
-.areas{padding:30px 18px 36px}
-
-.areas-head{margin-bottom:22px}
-
-.areas-head h2{font-size:30px;line-height:1.08}
-
-.areas-head p{font-size:12.5px;line-height:1.45;padding:0 8px}
-
-.area-grid{grid-template-columns:1fr;gap:18px}
-
-.area-card img{height:205px}
-
-.area-body{padding:14px 16px 16px}
-
-.area-body h3{font-size:18px}
-
-.area-body p{
-min-height:auto;
-font-size:14px;
-line-height:1.45;
-margin-bottom:12px;
-}
-
-.area-link{font-size:13px}
-
-/* Visión */
-.vision-image{min-height:260px}
-
-.vision-content{grid-template-columns:1fr;padding:30px 22px 28px}
-
-.vision-copy h2{font-size:34px}
-
-.vision-copy p{font-size:15px;line-height:1.5}
-
-.values{
-border-left:0;
-border-top:1px solid #cadde9;
-padding:27px 0 0;
-gap:16px;
-}
-
-/* Aviso y pie */
-.notice{padding:24px 18px}
-
-.notice-inner{gap:12px}
-
-.footer-main{padding:24px 18px;gap:22px}
-
-.footer-logo img{width:185px}
-
-.footer-nav{gap:14px 17px;font-size:11px}
-
-.footer-bottom{padding:16px 18px 80px;font-size:9.5px;gap:12px}
-
-.footer-bottom .script{font-size:26px}
-
-}
-
-
-@media(prefers-reduced-motion:reduce){
-
-html{scroll-behavior:auto}
-
-*,
-*::before,
-*::after{transition:none!important}
-
-.hero-btn:hover,
-.area-card:hover,
-.menu a.cart-link:hover{transform:none}
-
-}
-
-</style>
-
-<link rel="stylesheet" href="estilo-marca.css">
+<link rel="stylesheet" href="tema-celeste.css">
+<link rel="stylesheet" href="portada-celeste.css">
 </head>
-
-
 <body>
 
 <!-- Íconos (se dibujan igual en todos los teléfonos y computadoras) -->
@@ -1142,6 +95,9 @@ html{scroll-behavior:auto}
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
   <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
   <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.3 11h10.3l2.2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7h6zM19 7l-3 7h6zM8 21h8"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+
 </svg>
 
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -1151,7 +107,7 @@ html{scroll-behavior:auto}
 <div class="nav">
 
 <a class="brand" href="index.html" aria-label="BERYON - Inicio">
-<img width="600" height="100" src="beryon-logo-horizontal.svg" alt="BERYON Advanced Peptide Research">
+<img width="600" height="100" src="beryon-logo-horizontal-claro.svg" alt="BERYON Advanced Peptide Research">
 </a>
 
 <button class="mobile-btn" id="mobileButton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
@@ -1181,267 +137,104 @@ html{scroll-behavior:auto}
 
 <main id="contenido">
 
-
-<section class="hero" aria-labelledby="hero-title">
-
-<div class="hero-panel" aria-hidden="true"></div>
-
-<div class="hero-inner">
-
-<div class="hero-copy">
-
-<p class="hero-kicker">CIENCIA AVANZADA</p>
-
-<h1 id="hero-title">
-PARA UN FUTURO
-<span>MÁS SALUDABLE</span>
-</h1>
-
-<p class="hero-description">
-Péptidos, investigación e información científica.
-<br>
-Desde Ecuador para el mundo.
-</p>
-
-<a class="hero-btn" href="peptidos.html">EXPLORA NUESTROS PÉPTIDOS →</a>
-
+<section class="portada" aria-labelledby="hero-title">
+<div class="caja portada-texto">
+<h1 id="hero-title">Ciencia avanzada para un futuro más saludable</h1>
+<div class="portada-lado">
+<p>Péptidos, investigación e información científica, con certificados que puedes revisar tú mismo.</p>
+<div class="acciones">
+<a class="boton" href="peptidos.html">Explorar péptidos</a>
+<a class="boton claro" href="calidad.html">Ver certificados</a>
 </div>
-
 </div>
-
+</div>
+<div class="repisa">
+<nav class="frascos" aria-label="Fichas de péptidos">
+<a class="frasco" href="semaglutide.html"><span class="foto"><img src="frasco-semaglutide.webp" alt="" decoding="async"></span><span class="nombre">Semaglutide</span></a>
+<a class="frasco" href="tirzepatide.html"><span class="foto"><img src="frasco-tirzepatide.webp" alt="" decoding="async"></span><span class="nombre">Tirzepatide</span></a>
+<a class="frasco" href="retatrutide.html"><span class="foto"><img src="frasco-retatrutide.webp" alt="" decoding="async"></span><span class="nombre">Retatrutide</span></a>
+<a class="frasco" href="bpc157.html"><span class="foto"><img src="frasco-bpc157.webp" alt="" decoding="async"></span><span class="nombre">BPC-157</span></a>
+<a class="frasco" href="ghk-cu.html"><span class="foto"><img src="frasco-ghk-cu.webp" alt="" decoding="async"></span><span class="nombre">GHK-Cu</span></a>
+<a class="frasco" href="tesamorelin.html"><span class="foto"><img src="frasco-tesamorelin.webp" alt="" decoding="async"></span><span class="nombre">Tesamorelin</span></a>
+<a class="frasco" href="nad.html"><span class="foto"><img src="frasco-nad.webp" alt="" decoding="async"></span><span class="nombre">NAD+</span></a>
+<a class="frasco" href="mots-c.html"><span class="foto"><img src="frasco-mots-c.webp" alt="" decoding="async"></span><span class="nombre">MOTS-c</span></a>
+<a class="frasco" href="tb500.html"><span class="foto"><img src="frasco-tb500.webp" alt="" decoding="async"></span><span class="nombre">TB-500</span></a>
+<a class="frasco" href="ipamorelin.html"><span class="foto"><img src="frasco-ipamorelin.webp" alt="" decoding="async"></span><span class="nombre">Ipamorelin</span></a>
+<a class="frasco" href="selank.html"><span class="foto"><img src="frasco-selank.webp" alt="" decoding="async"></span><span class="nombre">Selank</span></a>
+<a class="frasco" href="semax.html"><span class="foto"><img src="frasco-semax.webp" alt="" decoding="async"></span><span class="nombre">Semax</span></a>
+</nav>
+</div>
 </section>
-
-
-<section class="pillars" aria-label="Pilares BERYON">
-
-<ul class="pillars-grid">
-
-<li class="pillar">
-<svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg>
-<strong>PÉPTIDOS<br>E INFORMACIÓN CIENTÍFICA</strong>
-</li>
-
-<li class="pillar">
-<svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
-<strong>CALIDAD<br>Y TRAZABILIDAD</strong>
-</li>
-
-<li class="pillar">
-<svg class="icon" aria-hidden="true"><use href="#i-microscope"/></svg>
-<strong>INVESTIGACIÓN<br>CIENTÍFICA</strong>
-</li>
-
-<li class="pillar">
-<svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>
-<strong>DESDE ECUADOR<br>PARA EL MUNDO</strong>
-</li>
-
-</ul>
-
-</section>
-
-
-<section class="essence" aria-labelledby="essence-title">
-
-<div class="essence-copy">
-
-<p class="section-label">NUESTRA ESENCIA</p>
-
-<h2 id="essence-title">CIENCIA<br>QUE TRANSFORMA</h2>
-
-<p>
-En BERYON creemos en el potencial de la ciencia para ampliar el conocimiento.
-Integramos investigación, información y acceso responsable a contenido sobre
-péptidos y nuevas moléculas, con una visión global y un compromiso local.
-</p>
-
-<a class="outline-btn" href="informacion.html">CONOCE MÁS SOBRE BERYON →</a>
-
-</div>
-
-<div class="essence-visual" role="img" aria-label="Viales de laboratorio BERYON">
-
-<div class="essence-overlay">
-
-<div>
-
-<h3>INVESTIGACIÓN<br>QUE IMPULSA<br>CONOCIMIENTO</h3>
-
-<div class="line" aria-hidden="true"></div>
-
-<p>PÉPTIDOS<br>CIENCIA<br>INVESTIGACIÓN<br>LONGEVIDAD</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
+<p class="aviso-uso">Toca un frasco para abrir su ficha. Uso exclusivo en investigación, no apto para consumo humano.</p>
 
 <section class="areas" aria-labelledby="areas-title">
-
-<div class="areas-head">
-
-<p class="section-label">ÁREAS DE INVESTIGACIÓN</p>
-
-<h2 id="areas-title">EXPLORA POR ÁREA CIENTÍFICA</h2>
-
-<p>Descubre las moléculas organizadas por campo de investigación.</p>
-
+<div class="caja">
+<h2 id="areas-title">Explora por área científica</h2>
+<p class="bajada">Descubre las moléculas organizadas por campo de investigación.</p>
+<div class="areas-red">
+<a class="area" href="peptidos.html?area=metabolismo"><img src="beryon-areas-metabolismo-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Metabolismo</h3><p>Regulación metabólica y composición corporal.</p></div></a>
+<a class="area" href="peptidos.html?area=rendimiento"><img src="beryon-areas-rendimiento-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Rendimiento</h3><p>Función física, energía y adaptación.</p></div></a>
+<a class="area" href="peptidos.html?area=recuperacion"><img src="beryon-areas-recuperacion-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Recuperación</h3><p>Investigación sobre tejidos y reparación.</p></div></a>
+<a class="area" href="peptidos.html?area=neurociencia"><img src="beryon-areas-neurociencia-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Neurociencia</h3><p>Señalización neuronal y función cognitiva.</p></div></a>
+<a class="area" href="peptidos.html?area=piel"><img src="beryon-areas-piel-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Piel</h3><p>Biología cutánea y matriz extracelular.</p></div></a>
+<a class="area" href="peptidos.html?area=longevidad"><img src="beryon-areas-longevidad-v2.webp" loading="lazy" decoding="async" alt=""><div><h3>Longevidad</h3><p>Metabolismo celular y envejecimiento.</p></div></a>
 </div>
-
-<div class="area-grid">
-
-<a class="area-card" href="peptidos.html?area=metabolismo">
-<img src="beryon-area-metabolismo.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Metabolismo</h3>
-<p>Regulación metabólica y composición corporal.</p>
-<span class="area-link">Explorar →</span>
 </div>
-</a>
-
-<a class="area-card" href="peptidos.html?area=rendimiento">
-<img src="beryon-area-rendimiento.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Rendimiento</h3>
-<p>Función física, energía y adaptación.</p>
-<span class="area-link">Explorar →</span>
-</div>
-</a>
-
-<a class="area-card" href="peptidos.html?area=recuperacion">
-<img src="beryon-area-recuperacion.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Recuperación</h3>
-<p>Investigación sobre tejidos y reparación.</p>
-<span class="area-link">Explorar →</span>
-</div>
-</a>
-
-<a class="area-card" href="peptidos.html?area=neurociencia">
-<img src="beryon-area-neurociencia.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Neurociencia</h3>
-<p>Señalización neuronal y función cognitiva.</p>
-<span class="area-link">Explorar →</span>
-</div>
-</a>
-
-<a class="area-card" href="peptidos.html?area=piel">
-<img src="beryon-area-piel.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Piel</h3>
-<p>Biología cutánea y matriz extracelular.</p>
-<span class="area-link">Explorar →</span>
-</div>
-</a>
-
-<a class="area-card" href="peptidos.html?area=longevidad">
-<img src="beryon-area-longevidad.webp" width="720" height="480" loading="lazy" decoding="async" alt="">
-<div class="area-body">
-<h3>Longevidad</h3>
-<p>Metabolismo celular y envejecimiento.</p>
-<span class="area-link">Explorar →</span>
-</div>
-</a>
-
-</div>
-
 </section>
 
-
-<section class="vision" aria-labelledby="vision-title">
-
-<div class="vision-image" aria-hidden="true"></div>
-
-<div class="vision-content">
-
-<div class="vision-copy">
-
-<p class="section-label">ECUADOR AL MUNDO</p>
-
-<h2 id="vision-title">UNA CIENCIA CON PROPÓSITO</h2>
-
-<p>
-Investigación, innovación y conocimiento,
-con la mirada puesta en un futuro mejor.
-</p>
-
-<a class="outline-btn" href="informacion.html">NUESTRA VISIÓN →</a>
-
+<section class="certificados" aria-labelledby="cert-title">
+<div class="caja cert-red">
+<div>
+<h2 id="cert-title">Mira el reporte de laboratorio antes de decidir</h2>
+<p class="bajada">Pureza y contenido medido de cada péptido, con el PDF completo para que lo revises tú mismo.</p>
+<a class="boton claro" href="calidad.html">Ver los 9 certificados</a>
 </div>
-
-<ul class="values">
-
-<li class="value">
-<svg class="icon" aria-hidden="true"><use href="#i-atom"/></svg>
-<div><strong>CIENCIA</strong><span>que transforma</span></div>
-</li>
-
-<li class="value">
-<svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>
-<div><strong>CONOCIMIENTO</strong><span>que perdura</span></div>
-</li>
-
-<li class="value">
-<svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>
-<div><strong>INNOVACIÓN</strong><span>sin límites</span></div>
-</li>
-
-<li class="value">
-<svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
-<div><strong>VIDAS</strong><span>con propósito</span></div>
-</li>
-
-</ul>
-
+<div>
+<div class="tabla-caja">
+<table>
+<thead><tr><th scope="col">Péptido</th><th scope="col">Pureza</th><th scope="col">Contenido</th><th scope="col">Reporte</th></tr></thead>
+<tbody>
+<tr><td>Retatrutide 30 mg</td><td>99,98 %</td><td>32,17 mg</td><td><a href="coa/retatrutide-30mg-2026101970380.pdf" aria-label="Certificado de Retatrutide 30 mg en PDF">PDF</a></td></tr>
+<tr><td>GHK-Cu 100 mg</td><td>99,87 %</td><td>116,55 mg</td><td><a href="coa/ghk-cu-100mg-sha01-26051785.pdf" aria-label="Certificado de GHK-Cu 100 mg en PDF">PDF</a></td></tr>
+<tr><td>MOTS-c 10 mg</td><td>99,87 %</td><td>11,18 mg</td><td><a href="coa/mots-c-10mg-2026101970380.pdf" aria-label="Certificado de MOTS-c 10 mg en PDF">PDF</a></td></tr>
+<tr><td>BPC-157 10 mg</td><td>99,83 %</td><td>11,03 mg</td><td><a href="coa/bpc157-10mg-2026101970380.pdf" aria-label="Certificado de BPC-157 10 mg en PDF">PDF</a></td></tr>
+<tr><td>NAD+ 1000 mg</td><td>97,32 %</td><td>1161,83 mg</td><td><a href="coa/nad-1000mg-sha01-26051785.pdf" aria-label="Certificado de NAD+ 1000 mg en PDF">PDF</a></td></tr>
+</tbody>
+</table>
 </div>
-
+<p class="nota">Reportes entregados por nuestro proveedor. Son informativos y sin validez legal: la mayoría viene de un laboratorio externo no acreditado (CMA/CNAS). Lo explicamos en Certificados.</p>
+</div>
+</div>
 </section>
 
-
-<section class="featured-peptides" aria-labelledby="featured-peptides-title">
-
-<p class="section-label">BERYON · BIBLIOTECA DESTACADA</p>
-<h2 id="featured-peptides-title">Péptidos destacados</h2>
-<p>Accede directamente a algunas de las fichas científicas más consultadas de BERYON.</p>
-
-<div class="featured-peptides-links">
-<a href="semaglutide.html">Semaglutide</a>
-<a href="tirzepatide.html">Tirzepatide</a>
-<a href="retatrutide.html">Retatrutide</a>
-<a href="ghk-cu.html">GHK-Cu</a>
-<a href="bpc157.html">BPC-157</a>
-<a href="mots-c.html">MOTS-c</a>
-<a href="nad.html">NAD+</a>
-<a href="tb500.html">TB-500</a>
+<section class="herramientas" aria-labelledby="herr-title">
+<div class="caja">
+<h2 id="herr-title">Entiende antes de elegir</h2>
+<div class="lista-h">
+<a href="comparador.html"><svg class="icon" aria-hidden="true"><use href="#i-compare"/></svg><strong>Comparador</strong><span>Mecanismo, receptores y evidencia de cada molécula, lado a lado.</span><b aria-hidden="true">→</b></a>
+<a href="calculadora.html"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg><strong>Calculadora</strong><span>Conversiones de concentración, volumen y marcas U-100.</span><b aria-hidden="true">→</b></a>
+<a href="tu-cuerpo-por-dentro-2.html"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><strong>Tu cuerpo por dentro</strong><span>Qué pasa cuando los mensajes entre células fallan.</span><b aria-hidden="true">→</b></a>
 </div>
-
-<p><a class="see-all" href="peptidos.html">Ver biblioteca completa →</a></p>
-
+</div>
 </section>
 
+<section class="proposito" aria-labelledby="vision-title">
+<div class="proposito-foto" role="img" aria-label="Frascos BERYON en un laboratorio"></div>
+<div class="proposito-texto">
+<h2 id="vision-title">Una ciencia con propósito</h2>
+<p>En BERYON creemos en el potencial de la ciencia para ampliar el conocimiento. Integramos investigación, información y acceso responsable a contenido sobre péptidos y nuevas moléculas, con una visión global.</p>
+<p class="firma">Una marca nacida de una promesa</p>
+<a class="boton claro" href="informacion.html">Conoce más sobre BERYON</a>
+</div>
+</section>
 
 <!-- REVISAR: ajusta este texto con tu asesor legal según cómo vendes tus productos en Ecuador -->
-<aside class="notice" aria-labelledby="notice-title">
-<div class="notice-inner">
+<aside class="aviso" aria-labelledby="notice-title">
+<div class="caja">
 <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
-<div>
-<strong id="notice-title">AVISO IMPORTANTE</strong>
-<p>
-La información publicada en BERYON tiene fines exclusivamente educativos e informativos.
-No constituye consejo médico, diagnóstico ni tratamiento, y no reemplaza la valoración
-de un profesional de la salud. Consulta siempre a tu médico antes de tomar cualquier decisión
-relacionada con tu salud.
-</p>
-</div>
+<p><strong id="notice-title">Aviso importante.</strong> La información publicada en BERYON tiene fines exclusivamente educativos e informativos. No constituye consejo médico, diagnóstico ni tratamiento, y no reemplaza la valoración de un profesional de la salud. Consulta siempre a tu médico antes de tomar cualquier decisión relacionada con tu salud.</p>
 </div>
 </aside>
-
-
 </main>
 
 
@@ -1450,7 +243,7 @@ relacionada con tu salud.
 <div class="footer-main">
 
 <div class="footer-logo">
-<img width="532" height="200" src="beryon-logo.svg" loading="lazy" decoding="async" alt="BERYON Advanced Peptide Research">
+<img width="532" height="200" src="beryon-logo-claro.svg" loading="lazy" decoding="async" alt="BERYON Advanced Peptide Research">
 </div>
 
 <nav class="footer-nav" aria-label="Navegación del pie de página">
@@ -1483,28 +276,7 @@ relacionada con tu salud.
 
 </div>
 
-<div class="footer-bottom">
-
-<div>
-PÉPTIDOS
-&nbsp; | &nbsp;
-CIENCIA
-&nbsp; | &nbsp;
-INVESTIGACIÓN
-&nbsp; | &nbsp;
-LONGEVIDAD
-</div>
-
-<div class="script">Una marca nacida de una promesa</div>
-
-<div>
-© <span id="year">2026</span> BERYON
-&nbsp; | &nbsp;
-ECUADOR, PARA UN MUNDO MÁS SALUDABLE
-</div>
-
-</div>
-
+<div class="footer-bottom">© <span id="year">2026</span> BERYON. Ciencia para un mundo más saludable.</div>
 </footer>
 
 

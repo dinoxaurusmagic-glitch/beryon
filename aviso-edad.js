@@ -21,7 +21,7 @@
   var css =
     "#ae-fondo{position:fixed;inset:0;z-index:5000;background:rgba(2,20,40,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto}" +
     "#ae-caja{background:#fff;color:#09234a;width:100%;max-width:440px;border-radius:18px;padding:0 24px 22px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.45);font-family:Inter,Arial,sans-serif;text-align:center;margin:auto}" +
-    "#ae-caja .ae-top{background:#062543;margin:0 -24px 18px;padding:18px 0}" +
+    "#ae-caja .ae-top{background:#d9f1fc;margin:0 -24px 18px;padding:18px 0}" +
     "#ae-caja img{width:150px;height:auto;margin:0 auto;display:block}" +
     "#ae-caja h2{font-family:Montserrat,Inter,Arial,sans-serif;font-size:21px;margin:0 0 8px;color:#062543}" +
     "#ae-caja p.ae-intro{font-size:14px;line-height:1.5;margin:0 0 16px;color:#3a5470}" +
@@ -46,7 +46,7 @@
     fondo.setAttribute("aria-labelledby", "ae-titulo");
     fondo.innerHTML =
       '<div id="ae-caja">' +
-        '<div class="ae-top"><img src="beryon-logo.svg" alt="BERYON" width="170" height="64"></div>' +
+        '<div class="ae-top"><img src="beryon-logo-claro.svg" alt="BERYON" width="170" height="64"></div>' +
         '<h2 id="ae-titulo">Antes de continuar</h2>' +
         '<p class="ae-intro">Este sitio ofrece péptidos de grado investigación. Para entrar, confirma que:</p>' +
         '<ul>' +

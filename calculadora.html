@@ -1,309 +1,65 @@
 <!DOCTYPE html>
 <html lang="es-EC"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#032442">
-<title>Calculadora de concentración para péptidos y moléculas | BERYON Ecuador</title>
-<meta name="description" content="Calculadora educativa BERYON Ecuador para conversiones matemáticas de concentración, volumen y marcas U-100. No recomienda dosis ni reconstitución.">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#8ed4f4">
+<title>Calculadora de concentración para péptidos y moléculas | BERYON</title>
+<meta name="description" content="Calculadora educativa BERYON para conversiones matemáticas de concentración, volumen y marcas U-100. No recomienda dosis ni reconstitución.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="author" content="BERYON">
 <link rel="canonical" href="https://beryon.net/calculadora.html"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:locale" content="es_EC"><meta property="og:site_name" content="BERYON"><meta property="og:title" content="Calculadora de concentración | BERYON Ecuador"><meta property="og:description" content="Herramienta educativa para conversiones matemáticas de concentración, volumen y marcas U-100."><meta property="og:url" content="https://beryon.net/calculadora.html"><meta property="og:image" content="https://beryon.net/beryon-logo.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora | BERYON Ecuador"><meta name="twitter:description" content="Calcula concentración, volumen y marcas U-100 a partir de los datos introducidos."><meta name="twitter:image" content="https://beryon.net/beryon-logo.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_EC"><meta property="og:site_name" content="BERYON"><meta property="og:title" content="Calculadora de concentración | BERYON"><meta property="og:description" content="Herramienta educativa para conversiones matemáticas de concentración, volumen y marcas U-100."><meta property="og:url" content="https://beryon.net/calculadora.html"><meta property="og:image" content="https://beryon.net/beryon-logo.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Calculadora | BERYON"><meta name="twitter:description" content="Calcula concentración, volumen y marcas U-100 a partir de los datos introducidos."><meta name="twitter:image" content="https://beryon.net/beryon-logo.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scrollbar-gutter:stable}
-body{font-family:Arial,Helvetica,sans-serif;background:#f2f8fb;color:#09234a;overflow-x:hidden}
+body{font-family:Arial,Helvetica,sans-serif;background:#f1fafe;color:#09234a;overflow-x:hidden}
 img{display:block;max-width:100%}a{text-decoration:none;color:inherit}button,input,select{font-family:inherit}
 :focus-visible{outline:3px solid #f2b544;outline-offset:3px}
 
-.hero{position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(4,36,66,.92) 0%,rgba(7,59,104,.72) 48%,rgba(4,36,66,.30) 100%),url("beryon-calculadora-hero.webp") center/cover no-repeat;color:#fff}
-.hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid rgba(242,181,68,.22);border-radius:50%;right:-100px;top:-250px;box-shadow:0 0 0 75px rgba(242,181,68,.05),0 0 0 150px rgba(242,181,68,.03)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(90deg,#8ed4f4 0%,#8ed4f4 46%,rgba(142,212,244,.72) 62%,rgba(142,212,244,.08) 84%),url("beryon-calculadora-hero.webp") center/cover no-repeat;color:#04294a}
+.hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #8ed4f4;border-radius:50%;right:-100px;top:-250px;box-shadow:0 10px 28px rgba(4,41,74,.08)}
 .hero-inner{max-width:1450px;margin:auto;padding:58px 34px 54px;position:relative;z-index:2}
-.eyebrow{color:#f2b544;font-size:11px;font-weight:900;letter-spacing:4px;margin-bottom:12px}
-.hero h1{font-size:clamp(42px,5vw,65px);line-height:1.02;letter-spacing:-1.4px;margin-bottom:15px}.hero h1 span{color:#f2b544}
-.hero p{max-width:790px;font-size:16px;line-height:1.6;color:#eaf7fc}
-.hero-note{max-width:830px;margin-top:15px;padding:10px 13px;border-radius:10px;background:rgba(3,30,57,.38);border:1px solid rgba(255,255,255,.13);font-size:12px;line-height:1.55;color:#d8edf6}
+.eyebrow{color:#04294a;font-size:11px;font-weight:900;letter-spacing:4px;margin-bottom:12px}
+.hero h1{font-size:clamp(42px,5vw,65px);line-height:1.02;letter-spacing:-1.4px;margin-bottom:15px}.hero h1 span{color:#04294a}
+.hero p{max-width:790px;font-size:16px;line-height:1.6;color:#04294a}
+.hero-note{max-width:830px;margin-top:15px;padding:10px 13px;border-radius:10px;background:#ffffff;border:1px solid #bfe0f0;font-size:12px;line-height:1.55;color:#04294a}
 
 .wrap{max-width:1180px;margin:auto;padding:34px 20px 56px}
 .calc-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:20px;align-items:start}
-.panel{background:#fff;border:1px solid #d9e7ef;border-radius:18px;padding:24px;box-shadow:0 13px 36px rgba(14,49,79,.09)}
+.panel{background:#fff;border:1px solid #bfe0f0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(4,41,74,.08)}
 .tag{font-size:10px;letter-spacing:3px;color:#c5080a;font-weight:900;margin-bottom:8px}
-.panel h2{font-size:29px;color:#082a5d;margin-bottom:8px}.panel>p{color:#60798d;line-height:1.6;font-size:13px}
-.molecule-row{margin-top:18px}.field label{display:block;font-size:11px;font-weight:900;margin-bottom:7px;color:#315b73}
-.field input,.field select{width:100%;min-height:49px;padding:0 13px;border-radius:10px;border:1px solid #cbdde7;background:#f8fbfd;color:#082a5d;font-size:14px}
-.field input:focus,.field select:focus{outline:none;border-color:#c5080a;box-shadow:0 0 0 4px rgba(197,8,10,.09)}
+.panel h2{font-size:29px;color:#082a5d;margin-bottom:8px}.panel>p{color:#29506f;line-height:1.6;font-size:13px}
+.molecule-row{margin-top:18px}.field label{display:block;font-size:11px;font-weight:900;margin-bottom:7px;color:#29506f}
+.field input,.field select{width:100%;min-height:49px;padding:0 13px;border-radius:10px;border:1px solid #bfe0f0;background:#f8fbfd;color:#082a5d;font-size:14px}
+.field input:focus,.field select:focus{outline:none;border-color:#c5080a;box-shadow:0 10px 28px rgba(4,41,74,.08)}
 .custom-name{display:none;margin-top:10px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:15px}
-.u100-box{margin-top:15px;padding:13px 14px;border-radius:11px;background:#edf8fc;border:1px solid #cfe9f3;color:#456b7f;font-size:12px;line-height:1.55}.u100-box strong{color:#c5080a}
-.calculate{width:100%;min-height:49px;margin-top:16px;border:0;border-radius:10px;background:linear-gradient(135deg,#f0282b,#c5080a);color:#fff;font-weight:900;font-size:14px;cursor:pointer;box-shadow:0 8px 20px rgba(197,8,10,.18)}
-.error{display:none;margin-top:12px;color:#8b2f2f;background:#fff1f1;border:1px solid #f0caca;padding:11px;border-radius:10px;font-size:12px}
+.u100-box{margin-top:15px;padding:13px 14px;border-radius:11px;background:#edf8fc;border:1px solid #bfe0f0;color:#29506f;font-size:12px;line-height:1.55}.u100-box strong{color:#c5080a}
+.calculate{width:100%;min-height:49px;margin-top:16px;border:0;border-radius:10px;background:#c5080a;color:#fff;font-weight:900;font-size:14px;cursor:pointer;box-shadow:0 10px 28px rgba(4,41,74,.08)}
+.error{display:none;margin-top:12px;color:#8b2f2f;background:#fff1f1;border:1px solid #bfe0f0;padding:11px;border-radius:10px;font-size:12px}
 .result-title{margin-top:20px;font-size:11px;font-weight:900;letter-spacing:2px;color:#c5080a}
 .result{margin-top:10px;display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
-.result-card{padding:15px;border-radius:12px;background:#f5fafc;border:1px solid #dce9f0}.result-card span{display:block;color:#61798b;font-size:10px;margin-bottom:6px}.result-card strong{font-size:21px;color:#082d59}.result-card.full{grid-column:1/-1}.result-card.full strong{font-size:17px}
-.formula{margin-top:14px;color:#6a8192;font-size:11px;line-height:1.55}
-.notice{margin-top:17px;padding:14px 15px;border-radius:12px;background:#f7fbfd;border:1px solid #d9e8ef;color:#597386;font-size:12px;line-height:1.6;border-left:4px solid #c5080a}
+.result-card{padding:15px;border-radius:12px;background:#f5fafc;border:1px solid #bfe0f0}.result-card span{display:block;color:#29506f;font-size:10px;margin-bottom:6px}.result-card strong{font-size:21px;color:#082d59}.result-card.full{grid-column:1/-1}.result-card.full strong{font-size:17px}
+.formula{margin-top:14px;color:#29506f;font-size:11px;line-height:1.55}
+.notice{margin-top:17px;padding:14px 15px;border-radius:12px;background:#f7fbfd;border:1px solid #bfe0f0;color:#29506f;font-size:12px;line-height:1.6;border-left:4px solid #c5080a}
 
-.steps{display:grid;gap:11px;margin-top:15px}.step{padding:14px;border-radius:12px;background:#f6fafc;border:1px solid #dce9f0}.step strong{color:#c5080a;display:block;margin-bottom:5px}.step p{color:#5b7487;line-height:1.5;font-size:13px}
-.links{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.links a{padding:9px 11px;border:1px solid #bcdce9;border-radius:8px;color:#c5080a;font-size:11px;font-weight:900;background:#fff}
+.steps{display:grid;gap:11px;margin-top:15px}.step{padding:14px;border-radius:12px;background:#f6fafc;border:1px solid #bfe0f0}.step strong{color:#c5080a;display:block;margin-bottom:5px}.step p{color:#29506f;line-height:1.5;font-size:13px}
+.links{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.links a{padding:9px 11px;border:1px solid #bfe0f0;border-radius:8px;color:#c5080a;font-size:11px;font-weight:900;background:#fff}
 
-footer{background:#032442;color:#fff}.footer-main{max-width:1450px;margin:auto;min-height:100px;padding:18px 28px;display:grid;grid-template-columns:260px 1fr auto;align-items:center;gap:30px}.footer-logo img{width:245px}.footer-nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;font-size:12px;font-weight:700}.footer-nav a:hover{color:#f2b544}.footer-social{display:flex;align-items:center;gap:10px}.footer-social a{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.25);font-weight:900}.footer-bottom{background:#fff;color:#244d77;min-height:70px;padding:17px 28px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:15px;font-size:11px;letter-spacing:1.25px}.footer-bottom div:nth-child(2){text-align:center;font-family:"Great Vibes","Brush Script MT",cursive;font-size:27px;letter-spacing:.5px;color:#0b3d76}.footer-bottom div:last-child{text-align:right}
-
-@media(max-width:920px){.calc-grid{grid-template-columns:1fr}.footer-main{grid-template-columns:1fr;text-align:center}.footer-logo img{margin:auto}.footer-social{justify-content:center}.footer-bottom{grid-template-columns:1fr;text-align:center}.footer-bottom div:last-child{text-align:center}}
+@media(max-width:920px){.calc-grid{grid-template-columns:1fr}}
 @media(max-width:650px){
 .hero-inner{padding:42px 20px 48px}.eyebrow{font-size:9.5px;letter-spacing:3px}.hero h1{font-size:38px}.hero p{font-size:14px;line-height:1.52}.hero-note{font-size:11px}
 .wrap{padding:24px 14px 42px}.panel{padding:18px 15px;border-radius:15px}.panel h2{font-size:25px}.fields{grid-template-columns:1fr;gap:12px}.field input,.field select{min-height:50px;font-size:16px}
 .result{grid-template-columns:1fr}.result-card.full{grid-column:auto}.result-card strong{font-size:20px}
 .calculate{min-height:51px}.steps{gap:10px}.links{display:grid;grid-template-columns:1fr}.links a{text-align:center;min-height:43px;display:flex;align-items:center;justify-content:center}
-.footer-main{padding:24px 18px;gap:22px}.footer-logo img{width:185px}.footer-nav{gap:14px 17px;font-size:11px}.footer-bottom{padding:16px 18px;font-size:9.5px;gap:12px}.footer-bottom div:nth-child(2){font-size:21px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-
-/* CABECERA COPIADA 100% DESDE INDEX */
-header{
-position:sticky;
-top:0;
-z-index:1000;
-background:#062543;
-border-bottom:1px solid rgba(255,255,255,.08);
-box-shadow:0 4px 18px rgba(0,0,0,.14);
-}.nav{
-width:100%;
-max-width:1540px;
-min-height:82px;
-margin:auto;
-padding:7px 34px;
- 
-display:flex;
-align-items:center;
-justify-content:space-between;
- 
-gap:25px;
-}.brand{
-display:flex;
-align-items:center;
-flex-shrink:0;
- 
-width:300px;
-overflow:visible;
-}.brand img{
-width:285px;
-height:66px;
- 
-object-fit:contain;
-object-position:left center;
- 
-transform:scale(1.12);
-transform-origin:left center;
-}.menu{
-display:flex;
-align-items:center;
-gap:24px;
- 
-font-size:13px;
-font-weight:700;
-color:#fff;
-}.menu a{
-position:relative;
-white-space:nowrap;
-opacity:.96;
-transition:.2s;
-}.menu a:hover,
-.menu a.active{
-color:#f2b544;
-}.menu a.active::after{
-content:"";
- 
-position:absolute;
-left:0;
-right:0;
-bottom:-12px;
- 
-height:2px;
- 
-background:#f2b544;
-border-radius:8px;
-}.mobile-btn{
-display:none;
- 
-width:48px;
-height:48px;
- 
-align-items:center;
-justify-content:center;
- 
-border-radius:12px;
- 
-border:1px solid rgba(255,255,255,.18);
- 
-background:transparent;
-color:#fff;
- 
-font-size:24px;
-cursor:pointer;
-}@media(max-width:1180px){
-.nav{
-padding:
-7px 20px;
-}.brand{
-width:235px;
-}.brand img{
-width:225px;
-transform:scale(1.1);
-}.menu{
-gap:13px;
-font-size:12px;
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}@media(max-width:1180px){
 }@media(max-width:920px){
-.mobile-btn{
-display:flex;
-}.menu{
-display:none;
-}.menu.open{
-display:flex;
- 
-position:fixed;
- 
-top:82px;
- 
-left:12px;
-right:12px;
- 
-flex-direction:column;
- 
-align-items:stretch;
- 
-gap:0;
- 
-padding:14px;
- 
-border-radius:15px;
- 
-background:#032442;
- 
-box-shadow:
-0 25px 70px rgba(0,0,0,.45);
-}.menu.open a{
-padding:
-14px 12px;
- 
-border-bottom:
-1px solid rgba(255,255,255,.08);
-}.menu a.active::after{
-display:none;
-}
 }@media(max-width:650px){
-.nav{
-padding:
-7px 14px;
-}.brand{
-width:205px;
-}.brand img{
-width:195px;
- 
-transform:none;
-}
 }@media(max-width:650px){
-header{
-position:sticky;
-top:0;
-}.nav{
-min-height:68px;
-padding:6px 12px;
-}.brand{
-width:175px;
-}.brand img{
-width:170px;
-height:52px;
-object-fit:contain;
-transform:none;
-}.mobile-btn{
-width:43px;
-height:43px;
-font-size:21px;
-border-radius:11px;
-}
-}.nav{
-max-width:1540px;
-min-height:82px;
-padding:7px 26px;
-gap:18px;
-}.brand{
-width:230px;
-min-width:230px;
-display:flex;
-align-items:center;
-overflow:visible;
-}.brand img{
-width:220px;
-height:62px;
-object-fit:contain;
-object-position:left center;
-transform:none;
-}.menu{
-margin-left:auto;
-gap:18px;
-font-size:12.5px;
-}.cart-link{
-display:inline-flex !important;
-align-items:center;
-justify-content:center;
-gap:7px;
-min-height:44px;
-padding:0 15px !important;
-border-radius:12px;
-background:linear-gradient(135deg,#f0282b,#c5080a);
-color:#fff !important;
-box-shadow:0 8px 22px rgba(227,4,3,.30);
-font-weight:900 !important;
-transition:.2s;
-}.cart-link:hover{
-transform:translateY(-2px);
-background:linear-gradient(135deg,#f0282b,#b5070a);
-color:#fff !important;
-}.cart-link::after{
-display:none !important;
-}.cart-icon{
-font-size:18px;
-line-height:1;
 }@media(max-width:1250px) and (min-width:921px){
-.nav{
-padding:7px 14px;
-gap:10px;
-}.brand{
-width:180px;
-min-width:180px;
-}.brand img{
-width:172px;
-height:56px;
-}.menu{
-gap:11px;
-font-size:11px;
-}.cart-link{
-min-height:40px;
-padding:0 11px !important;
-gap:5px;
-}.cart-icon{
-font-size:16px;
-}
 }@media(max-width:920px){
-.nav{
-min-height:68px;
-padding:6px 12px;
-}.brand{
-width:175px;
-min-width:175px;
-}.brand img{
-width:170px;
-height:52px;
-transform:none;
-}.menu.open{
-top:68px;
-}.menu.open .cart-link{
-margin-top:8px;
-min-height:48px;
-border-bottom:0;
-}
 }
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo-marca.css">
-</head><body>
+<link rel="stylesheet" href="tema-celeste.css">
+</head><body class="pagina p-calculadora">
 
 <header>
  
@@ -314,7 +70,7 @@ class="brand"
 href="index.html"
 aria-label="BERYON - Inicio">
  
-<img width="600" height="100" src="beryon-logo-horizontal.svg"
+<img width="600" height="100" src="beryon-logo-horizontal-claro.svg"
 alt="BERYON Advanced Peptide Research">
  
 </a>
@@ -374,7 +130,7 @@ Contacto
  
  
 <a class="cart-link" href="comprar.html" aria-label="Comprar" title="Comprar">
-<span class="cart-icon" aria-hidden="true">🛒</span>
+<svg class="ic-carrito" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.3l2.2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg>
 <span>Comprar</span>
 </a>
  
@@ -444,114 +200,44 @@ Contacto
 </div></section>
 </main>
 <footer>
- 
+
 <div class="footer-main">
- 
+
 <div class="footer-logo">
- 
-<a
-href="index.html"
-aria-label="BERYON - Inicio">
- 
-<img width="532" height="200" src="beryon-logo.svg"
-alt="BERYON Advanced Peptide Research">
- 
-</a>
- 
+<img width="532" height="200" src="beryon-logo-claro.svg" loading="lazy" decoding="async" alt="BERYON Advanced Peptide Research">
 </div>
- 
- 
-<nav
-class="footer-nav"
-aria-label="Navegación del pie de página">
- 
-<a href="index.html">
-Inicio
-</a>
- 
-<a href="areas.html">
-Áreas
-</a>
- 
-<a href="peptidos.html">
-Péptidos
-</a>
- 
-<a href="comprar.html">
-Comprar
-</a>
- 
-<a href="comparador.html">
-Comparador
-</a>
- 
-<a href="calculadora.html">
-Calculadora
-</a>
- 
-<a href="informacion.html">
-Información
-</a>
- 
-<a href="contacto.html">
-Contacto
-</a>
+
+<nav class="footer-nav" aria-label="Navegación del pie de página">
+
+<a href="index.html">Inicio</a>
+<a href="areas.html">Áreas</a>
+<a href="peptidos.html">Péptidos</a>
+<a href="comprar.html">Comprar</a>
+<a href="comparador.html">Comparador</a>
+<a href="calculadora.html">Calculadora</a>
+<a href="informacion.html">Información</a>
+<a href="contacto.html">Contacto</a>
 <a href="calidad.html">Certificados</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a>
- 
+
 </nav>
- 
- 
+
 <div class="footer-social">
- 
-<a
-href="https://www.facebook.com/profile.php?id=61592075751226"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Visitar BERYON en Facebook"
-title="Facebook">
+
+<a href="https://www.facebook.com/profile.php?id=61592075751226" target="_blank" rel="noopener noreferrer" aria-label="Visitar BERYON en Facebook" title="Facebook">
 <svg viewBox="0 0 24 24" aria-hidden="true">
 <path fill="currentColor" d="M13.5 22v-9h3l.45-3h-3.45V8.1c0-.87.24-1.46 1.53-1.46H17V3.96c-.34-.05-1.5-.14-2.85-.14-2.82 0-4.75 1.72-4.75 4.88V10H6.2v3h3.2v9h4.1z"/>
 </svg>
 </a>
- 
 <a href="https://www.instagram.com/beryon.ec/" target="_blank" rel="noopener noreferrer" aria-label="Visitar BERYON en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.08a3.18 3.18 0 1 1 0-6.36 3.18 3.18 0 0 1 0 6.36zm5.1-9.43a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/></svg></a>
 <a href="https://www.tiktok.com/@beryon.ec" target="_blank" rel="noopener noreferrer" aria-label="Visitar BERYON en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a7.8 7.8 0 0 0 4.4 1.4V6.6a4.4 4.4 0 0 1-4.4-4.6z"/></svg></a>
 <a href="mailto:beryon.ec@gmail.com" aria-label="Escribir a BERYON por correo" title="Correo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M3.5 5.5h17v13h-17z M3.8 6l8.2 6.6L20.2 6"/></svg></a>
 <a href="https://wa.me/593998833543?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20p%C3%A9ptidos%20de%20BERYON" target="_blank" rel="noopener noreferrer" aria-label="Escribir a BERYON por WhatsApp" title="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.02 3C8.84 3 3 8.7 3 15.72c0 2.48.74 4.9 2.14 6.96L3.73 28l5.48-1.39a13.2 13.2 0 0 0 6.8 1.88h.01C23.2 28.49 29 22.78 29 15.76 29 8.72 23.2 3 16.02 3zm0 23.34h-.01a11.05 11.05 0 0 1-5.63-1.52l-.4-.24-3.25.83.87-3.09-.26-.41a10.53 10.53 0 0 1-1.69-5.7c0-5.88 4.66-10.66 10.38-10.66 5.72 0 10.37 4.79 10.37 10.67 0 5.88-4.66 10.66-10.38 10.66zm5.69-7.98c-.31-.15-1.84-.89-2.13-.99-.29-.1-.5-.15-.71.15-.21.3-.81.99-.99 1.19-.18.2-.37.22-.68.07-.31-.15-1.31-.47-2.49-1.5-.92-.8-1.54-1.79-1.72-2.09-.18-.3-.02-.46.14-.61.14-.14.31-.37.47-.56.16-.19.21-.32.31-.52.1-.2.05-.38-.03-.53-.08-.15-.71-1.67-.97-2.29-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.38-.29.3-1.1 1.05-1.1 2.56 0 1.51 1.13 2.97 1.29 3.17.16.2 2.22 3.31 5.38 4.64.75.32 1.34.51 1.8.65.76.23 1.45.2 1.99.12.61-.09 1.84-.74 2.1-1.45.26-.72.26-1.33.18-1.46-.08-.13-.29-.2-.6-.35z"/></svg></a>
- 
+
 </div>
- 
+
 </div>
- 
- 
-<div class="footer-bottom">
- 
-<div>
- 
-PÉPTIDOS
-&nbsp; | &nbsp;
-CIENCIA
-&nbsp; | &nbsp;
-INVESTIGACIÓN
-&nbsp; | &nbsp;
-LONGEVIDAD
- 
-</div>
- 
-<div>
-Una marca nacida de una promesa
-</div>
- 
-<div>
- 
-ECUADOR
-&nbsp; | &nbsp;
-PARA UN MUNDO MÁS SALUDABLE
- 
-</div>
- 
-</div>
- 
+
+<div class="footer-bottom">© <span id="year">2026</span> BERYON. Ciencia para un mundo más saludable.</div>
 </footer>
 
 <script>
