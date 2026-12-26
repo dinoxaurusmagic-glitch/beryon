@@ -48,10 +48,10 @@
       '<div id="ae-caja">' +
         '<div class="ae-top"><img src="beryon-logo-claro.svg" alt="BERYON" width="170" height="64"></div>' +
         '<h2 id="ae-titulo">Antes de continuar</h2>' +
-        '<p class="ae-intro">Este sitio ofrece péptidos de grado investigación. Para entrar, confirma que:</p>' +
+        '<p class="ae-intro">Este sitio publica información científica sobre péptidos. Para entrar, confirma que:</p>' +
         '<ul>' +
           '<li><span class="ae-ok">✓</span><span>Soy <strong>mayor de 18 años</strong>.</span></li>' +
-          '<li><span class="ae-ok">✓</span><span>Entiendo que los productos son <strong>solo para investigación</strong> (Research Use Only) y <strong>no para consumo humano</strong>.</span></li>' +
+          '<li><span class="ae-ok">✓</span><span>Entiendo que el sitio es <strong>solo informativo</strong>: no recomienda usar estas sustancias ni las vende.</span></li>' +
           '<li><span class="ae-ok">✓</span><span>La información del sitio es educativa y <strong>no reemplaza la consulta con un profesional de salud</strong>.</span></li>' +
         '</ul>' +
         '<button type="button" id="ae-si">Sí, soy mayor de 18 y acepto</button>' +

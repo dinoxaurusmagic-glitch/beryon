@@ -117,7 +117,6 @@ body.p-404 p{color:var(--tinta)}
 .p-peptidos{--foto:url("beryon-peptidos-hero-v2.webp");--foco:78% center}
 .p-calculadora{--foto:url("beryon-calculadora-hero.webp");--foco:92% center}
 .p-comparador{--foto:url("beryon-comparador-hero.webp");--foco:88% center}
-.p-comprar{--foto:url("beryon-comprar-hero.webp");--foco:68% 78%}
 .p-contacto{--foto:url("beryon-contacto-hero.webp");--foco:78% center}
 .ib-1{--foto:url("beryon-info-laboratorio.webp");--foco:30% center}
 .ib-2{--foto:url("beryon-info-moleculas.webp");--foco:70% center}
@@ -150,3 +149,5 @@ body.p-404 p{color:var(--tinta)}
   .pagina .ib>*{margin:0 20px}
   .pagina .ib-tags{justify-content:flex-start;align-self:flex-start}
 }
+.p-contacto #sendButton{background:#c5080a!important;color:#fff!important;border:2px solid #000!important}
+.p-contacto #sendButton:hover{background:#970507!important}

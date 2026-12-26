@@ -56,7 +56,7 @@
       timeout: "La respuesta está tardando demasiado. Intenta de nuevo en un momento.",
       red: "No pude conectarme. Revisa tu conexión e intenta de nuevo.",
       formato: "Recibí una respuesta inválida del servidor. Intenta de nuevo en un momento.",
-      servidor: "El asistente no está disponible en este momento. Intenta de nuevo más tarde o escríbenos por WhatsApp."
+      servidor: "El asistente no está disponible en este momento. Intenta de nuevo más tarde o escríbenos por correo."
     };
 
     function add(text, who) {
