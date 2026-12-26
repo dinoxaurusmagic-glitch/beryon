@@ -14,14 +14,14 @@ body{line-height:1.55}
 
 /* Fila de frascos: el elemento propio de la página */
 .repisa{position:relative}
-.repisa::after{content:"";position:absolute;inset:auto 0 0;height:92px;background:#fff}
+.repisa::after{content:"";position:absolute;inset:0;background:#fff}
 .frascos{
   position:relative;z-index:1;display:flex;justify-content:center;gap:0;
-  width:min(1360px,100%);margin-inline:auto;padding:14px 20px 18px;
+  width:min(1360px,100%);margin-inline:auto;padding:34px 20px 18px;
 }
 .frasco{flex:1 1 0;min-width:0;max-width:112px;text-align:center;color:var(--tinta);font-weight:700;font-size:.8rem;border-radius:12px}
 .frasco .foto{display:block;height:200px;transition:transform .25s ease}
-.frasco img{width:100%;height:100%;max-width:none;object-fit:contain;object-position:bottom}
+.frasco img{width:100%;height:100%;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 7px 7px rgba(4,41,74,.28))}
 .frasco:hover .foto{transform:translateY(-10px)}
 .frasco span.nombre{display:block;padding-top:10px;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .2s}
 .frasco:hover .nombre{text-decoration-color:var(--rojo)}

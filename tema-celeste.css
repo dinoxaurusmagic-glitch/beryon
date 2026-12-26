@@ -105,14 +105,48 @@ footer{background:var(--cielo-claro);color:var(--tinta)}
 .ficha .hero :is(.label,.subtitle,.description){color:var(--tinta)}
 .ficha .hero .tag{background:#fff;border-color:#fff;color:var(--tinta)}
 /* Tienda: frasco recortado sobre celeste */
-.p-comprar .image-box{background:var(--cielo-claro)}
-.p-comprar .image-box img{object-fit:contain;padding:18px 0 14px}
+.p-comprar .image-box{background:#fff;border-bottom:1px solid #cfe6f2}
+.p-comprar .image-box img{object-fit:contain;padding:18px 0 14px;filter:drop-shadow(0 8px 9px rgba(4,41,74,.28))}
 .p-comprar .badge,.p-comprar .badge.research{background:#fff;color:var(--tinta);border-color:var(--cielo)}
 
 body.p-404{background:var(--cielo)}
 body.p-404 p{color:var(--tinta)}
 .pagina .approved-badge{background:#fff}
-/* En pantallas angostas la foto se atenúa para que el texto se lea */
-@media(max-width:900px){
-  .pagina .hero,.pagina .ib{box-shadow:inset 0 0 0 3000px rgba(142,212,244,.78)!important}
+/* ---------- Fotos de cabecera: a todo color y nunca debajo del texto ---------- */
+.p-areas{--foto:url("beryon-areas-hero-v2.webp");--foco:96% center}
+.p-peptidos{--foto:url("beryon-peptidos-hero-v2.webp");--foco:78% center}
+.p-calculadora{--foto:url("beryon-calculadora-hero.webp");--foco:92% center}
+.p-comparador{--foto:url("beryon-comparador-hero.webp");--foco:88% center}
+.p-comprar{--foto:url("beryon-comprar-hero.webp");--foco:68% 78%}
+.p-contacto{--foto:url("beryon-contacto-hero.webp");--foco:78% center}
+.ib-1{--foto:url("beryon-info-laboratorio.webp");--foco:30% center}
+.ib-2{--foto:url("beryon-info-moleculas.webp");--foco:70% center}
+.ib-3{--foto:url("beryon-info-calidad.webp");--foco:62% center}
+.con-foto .hero,.pagina .ib{background:var(--cielo)!important;position:relative;overflow:hidden;isolation:isolate;border-bottom:0}
+.con-foto .hero::before,.pagina .ib::before{content:"";position:absolute;inset:0 0 0 auto;z-index:1;width:47%;height:auto;background:var(--foto) var(--foco)/cover no-repeat;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);border:0;box-shadow:none;border-radius:0}
+.con-foto .hero::after,.pagina .ib::after{content:"";position:absolute;inset:0 0 0 auto;z-index:0;width:calc(47% + 10px);height:auto;background:#fff;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);border:0;box-shadow:none;border-radius:0}
+.con-foto .hero>*,.pagina .ib>*{position:relative;z-index:2}
+.pagina .ib{grid-template-columns:1fr;align-content:center;gap:14px}
+.pagina .ib-line{background:var(--rojo)}
+.pagina .ib-tags{display:flex;flex-wrap:wrap;gap:6px 18px;letter-spacing:.06em;font-weight:700}
+.p-areas .purpose{background:var(--cielo)}
+@media(min-width:901px){
+  .con-foto,.pagina{--margen:max(34px,calc((100vw - 1450px)/2 + 34px));--texto-ancho:calc(53vw - var(--margen) - 44px)}
+  .con-foto .hero{min-height:430px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:48px var(--margen)}
+  .con-foto .hero-inner{width:100%;max-width:none;margin:0;padding:0;text-align:left}
+  .con-foto .hero :is(h1,p,.hero-note,.hero-copy,.eyebrow,.kicker){max-width:var(--texto-ancho);margin-left:0;margin-right:0;text-align:left}
+  .p-contacto .hero p{margin-top:0;margin-bottom:0}
+  .con-foto .hero h1{font-size:clamp(36px,4.3vw,66px);line-height:1.04}
+  .pagina .ib{min-height:270px;padding-left:var(--margen)}
+  .pagina .ib>*{max-width:var(--texto-ancho)}
+}
+@media(max-width:900.98px){
+  .con-foto .hero,.pagina .ib{display:flex;flex-direction:column;min-height:0;padding:0 0 34px}
+  .con-foto .hero::before,.pagina .ib::before{position:relative;inset:auto;order:-1;flex:none;width:100%;height:clamp(200px,42vw,340px);margin-bottom:24px;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),0 100%)}
+  .con-foto .hero::after,.pagina .ib::after{display:none}
+  .con-foto .hero-inner{padding:0 20px}
+  .con-foto .hero,.con-foto .hero-inner{text-align:left}
+  .p-contacto .hero>*{margin-left:20px;margin-right:20px}
+  .pagina .ib>*{margin:0 20px}
+  .pagina .ib-tags{justify-content:flex-start;align-self:flex-start}
 }
